@@ -1,122 +1,168 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,100:00B368&height=170&section=header&text=Hazem%20Gamal&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20Cybersecurity%20Analyst&descAlignY=60&descSize=18" alt="Hazem Gamal"/>
+```
+╔══════════════════════════════════════════════╗
+║ > SYSTEM BOOT SEQUENCE INITIATED...          ║
+║ > IDENTITY MODULE: HAZEM GAMAL               ║
+║ > ROLE: FULL-STACK ENGINEER                  ║
+║ >       + SECURITY ANALYST                   ║
+║ > STATUS: ONLINE ██████████ 100%             ║
+╚══════════════════════════════════════════════╝
+```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00B368&center=true&vCenter=true&width=700&lines=Architecting+secure+web+systems;Penetration+Testing+%26+Vulnerability+Assessment;Security-first+mindset+%7C+DevSecOps)](https://hazem-gamal-kamal.vercel.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00E676&background=00000000&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%2F+Cybersecurity+Analyst;Architecting+Systems.+Hardening+Attack+Surfaces.;Security-First+Mindset+%7C+DevSecOps+Practitioner)](https://hazem-gamal-kamal.vercel.app/)
 
-![Location](https://img.shields.io/badge/Egypt-7B61FF?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0A0A0F)
-![Focus](https://img.shields.io/badge/Focus-Pen_Testing_%7C_Web_Architecture-00B368?style=flat-square&labelColor=0A0A0F)
-![Certs](https://img.shields.io/badge/Certifications-7-7B61FF?style=flat-square&labelColor=0A0A0F)
+<img src="https://img.shields.io/badge/CLEARANCE-GRANTED-00FF88?style=flat-square&labelColor=0A0A0F&logo=shieldsdotio&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/LOCATION-EGYPT-7B61FF?style=flat-square&labelColor=0A0A0F"/>
+<img src="https://img.shields.io/badge/FOCUS-PEN__TESTING_%2F_WEB_ARCH-00FF88?style=flat-square&labelColor=0A0A0F"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hazem--gamal--kamal-00B368?style=flat-square&logo=vercel&logoColor=white&labelColor=0A0A0F)](https://hazem-gamal-kamal.vercel.app/)
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hazemgmall-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A0A0F)](https://www.linkedin.com/in/hazemgmall/)
-[![Gmail](https://img.shields.io/badge/Email-hazemgmall45-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0A0A0F)](mailto:hazemgmall45@gmail.com)
+[![Gmail](https://img.shields.io/badge/Mail-hazemgmall45-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0A0A0F)](mailto:hazemgmall45@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=0A0A0F)](https://wa.me/201025547663)
 
 </div>
 
 ---
 
-## About
+## `$ whoami`
 
-I'm a full-stack engineer with a cybersecurity background. I build web applications and then try to break them, so security is part of the design from the first commit rather than a patch at the end.
-
-- **Philosophy:** build secure by default, and treat every system as a target.
-- **Focus:** penetration testing and vulnerability assessment, scalable web architectures, DevSecOps.
-- **Threat model:** OWASP Top 10, network attack vectors, endpoint hardening.
-
----
-
-## Tech Stack
-
-**Frontend**
-
-![React](https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,redux,tailwind,bootstrap,materialui,html,css&theme=dark)
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,py,java,cpp,graphql&theme=dark)
-
-**Database & Tools**
-
-![Tools](https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,vercel,postman,git,github,linux,kali&theme=dark)
-
-**Security**
-
-![Pentest](https://img.shields.io/badge/Penetration_Testing-00B368?style=flat-square&labelColor=0A0A0F)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-00B368?style=flat-square&labelColor=0A0A0F)
-![CTF](https://img.shields.io/badge/CTF-00B368?style=flat-square&labelColor=0A0A0F)
-![OWASP](https://img.shields.io/badge/OWASP-00B368?style=flat-square&labelColor=0A0A0F)
-![Network Defense](https://img.shields.io/badge/Network_Defense-7B61FF?style=flat-square&labelColor=0A0A0F)
-![Endpoint Security](https://img.shields.io/badge/Endpoint_Security-7B61FF?style=flat-square&labelColor=0A0A0F)
-![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-7B61FF?style=flat-square&labelColor=0A0A0F)
+```yaml
+name        : Hazem Gamal
+role        : Full-Stack Engineer + Cybersecurity Analyst
+location    : Egypt
+philosophy  : "Build secure by default. Treat every system as a target."
+focus       :
+  - Penetration Testing & Vulnerability Assessment
+  - Scalable, resilient web architectures
+  - DevSecOps integration
+certifications_count: 7
+threat_model: OWASP Top 10 · Network Vectors · Endpoint Hardening
+```
 
 ---
 
-## Projects
+## `$ ls -la /skills`
 
-| Project | Description | Stack |
-|:--|:--|:--|
-| [**Portfolio v2**](https://hazem-gamal-kamal.vercel.app/) | Latest personal portfolio with professional milestones | `React` `TypeScript` `Tailwind` `NestJS` |
-| [**Market System**](https://final2-ten.vercel.app/) | Inventory and sales management with secure authentication flows | `MongoDB` `Express` `React` `Node.js` |
-| [**Star Car**](https://star-car-web.vercel.app/) | Car rental platform with booking management | `React` |
-| [**Al-Durra Travel**](https://al-dorra-travel.vercel.app/) | Full-stack travel agency web platform | `React` `MongoDB` `Express` |
-| [**Portfolio v1**](https://hazemgamal-sable.vercel.app/) | First version of my portfolio | `React` `TypeScript` `Tailwind` |
+**`/frontend`**
+```
+React · Angular · Next.js · TypeScript · Redux
+Tailwind · Bootstrap · MUI
+HTML5 · CSS3 · JavaScript
+```
+
+**`/backend`**
+```
+Node.js · NestJS · Express
+PHP · Laravel
+Python · Java · C++
+REST · GraphQL · WebSockets
+```
+
+**`/database & cloud`**
+```
+MongoDB · MySQL · Firebase
+Vercel · Docker
+Postman · REST APIs
+```
+
+**`/security`**
+```
+Penetration Testing · Ethical Hacking · CTF
+Network Defense · OWASP · Endpoint Security
+Vulnerability Assessment · Kali Linux
+```
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,nodejs,nestjs,express,php,laravel,py,java,cpp,mongodb,mysql,firebase,docker,postman,linux,kali&theme=dark&perline=10" alt="skills"/>
+
+</div>
 
 ---
 
-## Certifications
+## `$ cat /certs/index`
+
+<div align="center">
 
 | Certificate | Issuer | Domain |
-|:--|:--|:--|
+|:---|:---|:---|
 | **Junior Cybersecurity Analyst** | Cisco / NetAcad | Threat Analysis |
 | **Ethical Hacker** | Cisco | Offensive Security |
 | **Endpoint Security** | Cisco | System Hardening |
 | **Network Defense** | Cisco | Network Security |
 | **Networking Basics** | Cisco | Infrastructure |
-| **Introduction to Cybersecurity** | Cisco | Security Foundations |
-| **Technosphere '25 Camp** | Technosphere | Applied Security |
+| **Intro to Cybersecurity** | Cisco | Security Foundations |
+| **Technosphere '25 Camp** | — | Applied Security |
+
+</div>
 
 ---
 
-## GitHub Stats
+## `$ ls /projects --detailed`
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hazemio&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=00FF88&icon_color=7B61FF&text_color=a0aec0&ring_color=00FF88"/>
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hazemio&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=00FF88&text_color=a0aec0"/>
+| `project_name` | `description` | `stack` | `status` |
+|:---|:---|:---|:---:|
+| [**portfolio.v2**](https://hazem-gamal-kamal.vercel.app/) | Latest personal portfolio with professional milestones | `React` `TS` `Tailwind` `Nest` | `LIVE` |
+| [**market-system**](https://final2-ten.vercel.app/) | Inventory & sales management with secure authentication flows | `MERN Stack` | `LIVE` |
+| [**star-car**](https://star-car-web.vercel.app/) | Car rental platform with booking management | `React.js` | `LIVE` |
+| [**al-durra-travel**](https://al-dorra-travel.vercel.app/) | Full-stack travel agency web platform | `React` `MongoDB` `Express` | `LIVE` |
+| [**portfolio.v1**](https://hazemgamal-sable.vercel.app/) | First portfolio version | `React` `TS` `Tailwind` | `LIVE` |
 
-<img alt="Streak" src="https://streak-stats.demolab.com?user=hazemio&theme=dark&hide_border=true&background=0A0A0F&ring=00FF88&fire=7B61FF&currStreakLabel=00FF88"/>
+</div>
 
-<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=hazemio&bg_color=0A0A0F&color=00FF88&line=7B61FF&point=FFFFFF&area=true&hide_border=true"/>
+---
+
+## `$ htop --github`
+
+<div align="center">
+
+<img height="165" alt="stats" src="https://github-readme-stats.vercel.app/api?username=hazemio&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=00FF88&icon_color=7B61FF&text_color=a0aec0&ring_color=00FF88"/>
+<img height="165" alt="top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hazemio&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=00FF88&text_color=a0aec0"/>
+
+<img alt="streak" src="https://streak-stats.demolab.com?user=hazemio&theme=dark&hide_border=true&background=0A0A0F&ring=00FF88&fire=7B61FF&currStreakLabel=00FF88"/>
+
+<img alt="activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=hazemio&bg_color=0A0A0F&color=00FF88&line=7B61FF&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
 <!--
-Uncomment AFTER running the "Snake" workflow once (Actions tab -> Snake -> Run workflow):
+Uncomment AFTER running the "Snake" workflow once (Actions -> Snake -> Run workflow):
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hazemio/hazemio/output/github-snake-dark.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hazemio/hazemio/output/github-snake.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/hazemio/hazemio/output/github-snake.svg"/>
 </picture>
 </div>
 -->
 
 ---
 
-## Currently
+## `$ tail -f /logs/current`
 
-- Deepening advanced penetration testing workflows
-- Building production-grade full-stack architectures
-- Integrating security checks into CI/CD pipelines (DevSecOps)
+```
+[INFO]  Currently hardening: Advanced Penetration Testing workflows
+[INFO]  Building: Production-grade full-stack architectures
+[WARN]  Attack surface analysis: ONGOING
+[OK]    DevSecOps pipeline: ACTIVE
+[OK]    Threat monitoring: 24/7
+```
 
 ---
 
 <div align="center">
 
-Open to collaboration and security-focused projects. Reach out through any of the links above.
+```
+╔══════════════════════════════════════════════╗
+║   CONNECTION SECURED · TLS 1.3 · AES-256     ║
+║         HAZEM GAMAL © 2026                   ║
+╚══════════════════════════════════════════════╝
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,100:00B368&height=90&section=footer" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF88&height=60&section=footer" alt=""/>
 
 </div>
