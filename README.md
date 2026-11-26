@@ -3,7 +3,7 @@
 ```
 ╔══════════════════════════════════════════════╗
 ║ > SYSTEM BOOT SEQUENCE INITIATED...          ║
-║ > IDENTITY MODULE: HAZEM GAMAL               ║
+║ > IDENTITY MODULE: HAZEM GAMAL KAMAL               ║
 ║ > ROLE: FULL-STACK ENGINEER                  ║
 ║ >       + SECURITY ANALYST                   ║
 ║ > STATUS: ONLINE ██████████ 100%             ║
